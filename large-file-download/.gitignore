@@ -1,5 +1,7 @@
 # Large test files
 backend/src/main/resources/files/1000mb.txt
+backend/src/main/resources/files/sample-100mb.pdf
+backend/target/classes/files/sample-100mb.pdf
 backend/target/classes/files/1000mb.txt
 
 # Build output
