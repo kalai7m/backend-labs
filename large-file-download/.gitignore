@@ -1,0 +1,14 @@
+# Large test files
+backend/src/main/resources/files/1000mb.txt
+backend/target/classes/files/1000mb.txt
+
+# Build output
+target/
+backend/target/
+
+# IDE
+.vscode/
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/dist/
