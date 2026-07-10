@@ -1,0 +1,9 @@
+backend/target/
+frontend/
+docker-compose/
+.git/
+.gitignore
+.vscode/
+.idea/
+node_modules/
+README.md

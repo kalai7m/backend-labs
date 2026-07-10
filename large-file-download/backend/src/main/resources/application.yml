@@ -1,0 +1,20 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: streaming-download-demo
+  servlet:
+    multipart:
+      enabled: false
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+logging:
+  level:
+    root: INFO
+    com.meetup.download: INFO
